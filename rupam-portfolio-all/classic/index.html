@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rupam Biswas, Java Full Stack Developer</title>
+<meta name="claude:search" content="Portfolio website of Rupam Biswas, a Java full stack developer. Visitors can browse projects, skills, internships and education, and try a small API-style explorer that returns profile details as JSON.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="wrap">
+<strong>Rupam Biswas</strong>
+<span><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></span>
+</nav>
+<main class="wrap">
+<div class="hero">
+<div>
+<h1>Java full stack developer</h1>
+<p class="lead">I’m a 2025 Computer Science graduate. I build web applications with Spring Boot, React and MySQL, and I’m looking for a fresher role in Bengaluru.</p>
+<a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/Rupam1234567899" target="_blank" rel="noopener">View GitHub</a>
+</div>
+<div class="api">
+<div class="tabs" role="group" aria-label="Explore my profile as an API">
+<button data-k="developer" aria-pressed="true">GET /developer</button>
+<button data-k="stack" aria-pressed="false">GET /stack</button>
+<button data-k="education" aria-pressed="false">GET /education</button>
+</div>
+<pre id="out" aria-live="polite"></pre>
+</div>
+</div>
+
+<section id="projects">
+<h2>Projects</h2>
+<article class="project">
+<div><h3>Online Voting Management System</h3><p class="stack">Java, Spring Boot, MySQL, HTML, CSS, JavaScript</p></div>
+<ul><li>Separate Admin and Voter modules with role-based access.</li><li>REST APIs for registration, authentication and vote submission.</li><li>Server-side checks and a schema designed to block duplicate votes.</li></ul>
+</article>
+<article class="project">
+<div><h3>Department Connect</h3><p class="stack">Spring Boot, Hibernate, React, MySQL</p></div>
+<ul><li>A communication app for students, teachers and parents.</li><li>REST APIs for users, announcements and assignments.</li><li>Role-based dashboards with real-time notifications.</li></ul>
+</article>
+<article class="project">
+<div><h3>Iris Flower Classification</h3><p class="stack">Python, scikit-learn, Spring Boot</p><p><a href="https://github.com/Rupam1234567899/BharatIntern/tree/main/Task-3%20-%20Iris%20Flower%20Classification/Iris%20Flowers%20Classification" target="_blank" rel="noopener">View Iris code on GitHub</a></p></div>
+<ul><li>KNN and Decision Tree models with 96%+ accuracy on the Iris dataset.</li><li>A Spring Boot REST endpoint that serves predictions.</li></ul>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="skills">
+<div><dt>Backend</dt><dd>Java (core and advanced), Spring Boot, Spring MVC, Hibernate, Collections, REST APIs</dd></div>
+<div><dt>Frontend</dt><dd>React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS</dd></div>
+<div><dt>Data</dt><dd>MySQL, SQL</dd></div>
+<div><dt>Foundations</dt><dd>OOP, MVC architecture, CRUD, Agile basics, C</dd></div>
+<div><dt>Tools</dt><dd>GitHub, IntelliJ IDEA, VS Code, XAMPP, Linux, Windows</dd></div>
+</dl>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<div class="time">
+<article><h3>B.E. Computer Science</h3><p>Coimbatore Institute of Technology, 2021 to 2025</p></article>
+<article><h3>Machine Learning Intern, Bharat Intern</h3><p>January 2024</p><p>Built and evaluated classification models with scikit-learn, using cross-validation and tuning to handle overfitting.</p></article>
+<article><h3>Web Development Intern, EmGlitz Technologies</h3><p>August 2023, Coimbatore</p><p>Built and improved responsive web pages with HTML5 and CSS3 alongside the team.</p></article>
+</div>
+</section>
+</main>
+<footer class="wrap" id="contact">
+<h2>Hiring a Java developer?</h2>
+<a class="btn main" href="mailto:rupambiswas200317@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/rupam-biswas-99393b289" target="_blank" rel="noopener">Connect on LinkedIn</a>
+<p>rupambiswas200317@gmail.com</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
